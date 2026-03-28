@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Lance Carizo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body oncontextmenu="return false" ondragstart="return false" onselectstart="return false">
+  <canvas id="starCanvas" class="star-canvas"></canvas>
+  <div id="blurOverlay" class="blur-overlay"></div>
+  
+  <div id="imageModal" class="image-modal">
+    <div class="modal-content">
+      <button class="close-modal" id="closeModal">&times;</button>
+      <img id="modalImage" src="" alt="Hackathon Photo">
+    </div>
+  </div>
+  
+  <div id="videoModal" class="video-modal">
+    <div class="video-modal-content">
+      <button class="close-video-modal" id="closeVideoModal">&times;</button>
+      <video id="modalVideo" controls autoplay loop>
+        <source src="" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+  
+  <div class="container" style="padding-top: 2rem; padding-bottom: 2rem;">
+    <div class="header-container">
+      <div class="header-left">
+        <img class="profile-image" src="assets/image/profile-light.jpg" alt="Lance Carizo Profile" id="profileImg" onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?background=000000&color=fff&bold=true&size=100&name=Lance+Carizo&length=2&fontsize=50'">
+        <div class="header-info">
+          <div class="name-wrapper">
+            <h1>Lance Carizo</h1>
+            <button class="theme-toggle" id="themeToggle">
+              <i class="fas fa-moon" id="themeIcon"></i>
+              <span id="themeText">Dark</span>
+            </button>
+          </div>
+          <p class="location-text">
+            <i class="fas fa-map-marker-alt"></i> Legazpi City, Philippines
+          </p>
+          <div class="badge-container">
+            <span class="badge"><i class="fas fa-microchip"></i> Aspiring Developer</span>
+            <span class="badge"><i class="fas fa-code"></i> Hackathon Participant</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="about-section">
+      <div class="about-header">
+        <h2><i class="fas fa-user" style="margin-right: 0.75rem;"></i>About</h2>
+        <div class="stats-mini">
+          <div class="stat-mini-item">
+            <div class="stat-mini-icon"><i class="fas fa-graduation-cap"></i></div>
+            <div class="stat-mini-info">
+              <h4>3rd Year</h4>
+              <p>CS Student</p>
+            </div>
+          </div>
+          <div class="stat-mini-item">
+            <div class="stat-mini-icon"><i class="fas fa-code"></i></div>
+            <div class="stat-mini-info">
+              <h4>15+</h4>
+              <p>Projects</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about-wrapper">
+        <div class="about-content">
+          <p style="color: var(--text-secondary); margin-bottom: 1rem;">
+            Hey! I'm Lance Carizo, a 3rd-year Computer Science student who loves coding, problem-solving, and exploring new tech. 
+            I enjoy building websites, apps, and experimenting with new ideas.
+          </p>
+          <p style="color: var(--text-secondary); margin-bottom: 1rem;">
+            I like working with others, learning on the go, and creating things that actually work. 
+            My goal is to become a future developer, kung di palarin, future mo na lang jokonleee hahahaha kinikileg kana siguro.
+          </p>
+        </div>
+        <div class="about-sidebar">
+          <div class="current-focus">
+            <div class="focus-title"><i class="fas fa-bolt"></i> CURRENT FOCUS</div>
+            <div class="focus-item">
+              <i class="fab fa-react"></i>
+              <span>React Native</span>
+            </div>
+            <div class="focus-item">
+              <i class="fas fa-brain"></i>
+              <span>Web & Mobile Development</span>
+            </div>
+            <div class="focus-item">
+              <i class="fas fa-cloud"></i>
+              <span>Cloud Architecture</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <h2 id="hackathons"><i class="fas fa-trophy" style="margin-right: 0.75rem;"></i>Hackathons & Achievements</h2>
+    <div class="hackathons-grid">
+      <div class="card">
+        <div class="timeline-item">
+          <div class="timeline-year">2025</div>
+          <h3>AI.DEAS FOR IMPACT 2025 Region V – Top 10 Finalist</h3>
+          <p style="color: var(--text-secondary);">Built an AI-powered flood prediction system using IoT sensors and AI. Ranked in the Top 10 Finalists for Region V in the DICT AI Innovation Hackathon.</p>
+          <a href="#" class="hackathon-link" id="hackathon1" data-type="link"><i class="fab fa-facebook"></i> View on Facebook →</a>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2025</div>
+          <h3>Tiger Commando – SparkLAB Hackathon 2025 – 3rd Place</h3>
+          <p style="color: var(--text-secondary);">Held at Ateneo de Naga University, built Larga, an innovative solution, during a 2-day hackathon. Secured 3rd place among student teams for creativity, technical execution, and impact.</p>
+          <a href="#" class="hackathon-link" id="hackathon2" data-type="image" data-src="assets/images/tigercommando1.jpg"><i class="fas fa-camera"></i> View Hackathon Photos →</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="timeline-item">
+          <div class="timeline-year">2025</div>
+          <h3>Victor Magtanggol – Hack4Gov 2025 – Top 12 Finalist</h3>
+          <p style="color: var(--text-secondary);">Ranked among the Top 12 Finalists in the Hack4Gov 2025 regional competition, showcasing innovation and impact in government-focused technology solutions.</p>
+          <a href="#" class="hackathon-link" id="hackathon3" data-type="image" data-src="assets/images/hack4gov.jpg"><i class="fas fa-camera"></i> View Hackathon Photos →</a>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2026</div>
+          <h3>UNLEASH Hack Legazpi 2026</h3>
+          <p style="color: var(--text-secondary);">Built a disaster-resilience solution, during a 2-day hackathon at Bicol University. Developed innovative technology to address critical city resilience issues, showcasing creativity, technical execution, and impact.</p>
+          <a href="#" class="hackathon-link" id="hackathon4" data-type="image" data-src="assets/images/devcon2.jpg"><i class="fas fa-camera"></i> View Hackathon Photos →</a>
+        </div>
+      </div>
+    </div>
+    
+    <h2><i class="fas fa-project-diagram" style="margin-right: 0.75rem;"></i>Recent Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-title">BicolExpress.net</div>
+        <div class="project-description">
+          A news-based platform designed to deliver timely and reliable news updates in a clean and accessible web interface.
+        </div>
+        <a href="#" class="hackathon-link"><i class="fas fa-external-link-alt"></i> View Project →</a>
+      </div>
+      <div class="project-card">
+        <div class="project-title">GABAI</div>
+        <div class="project-description">
+          A smart flood monitoring and alert platform designed to provide real-time water level updates and early warnings for communities.
+        </div>
+        <a href="#" class="hackathon-link"><i class="fas fa-external-link-alt"></i> View Project →</a>
+      </div>
+      <div class="project-card">
+        <div class="project-title">Sakayna</div>
+        <div class="project-description">
+          A vehicle rental application for motorcycles and other vehicles designed to make booking simple, fast, and convenient.
+        </div>
+        <a href="#" class="hackathon-link"><i class="fas fa-external-link-alt"></i> View Project →</a>
+      </div>
+    </div>
+    
+    <div class="education-grid">
+      <div class="card"><h3><i class="fas fa-graduation-cap"></i> Education</h3><p style="font-weight: 600;">BS Computer Science</p><p style="color: var(--text-secondary);">Southern Luzon Technological College Foundation</p><p class="timeline-year" style="margin-top: 0.5rem;">2019</p></div>
+      <div class="card"><h3><i class="fas fa-code"></i> Hello World! </h3><p style="color: var(--text-secondary);">Wrote my first line of code</p><p class="timeline-year">2019</p></div>
+    </div>
+    
+    <h2 id="tech"><i class="fas fa-layer-group" style="margin-right: 0.75rem;"></i>Tech Stack</h2>
+    <div class="tech-stack-grid">
+      <div class="card">
+        <h3><i class="fas fa-laptop-code"></i> Frontend Development</h3>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+          <span class="tech-tag">CSS3</span>
+          <span class="tech-tag">JavaScript (ES6+)</span>
+          <span class="tech-tag">Tailwind CSS</span>
+          <span class="tech-tag">React</span>
+          <span class="tech-tag">Next.js</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3><i class="fas fa-server"></i> Backend & Database</h3>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+          <span class="tech-tag">PHP</span>
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">Node.js</span>
+          <span class="tech-tag">Laravel</span>
+          <span class="tech-tag">MySQL</span>
+          <span class="tech-tag">MongoDB</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3><i class="fas fa-cloud"></i> DevOps & Cloud</h3>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+          <span class="tech-tag">AWS</span>
+          <span class="tech-tag">Docker</span>
+          <span class="tech-tag">GitHub Actions</span>
+        </div>
+      </div>
+    </div>
+    
+    <h2><i class="fas fa-images" style="margin-right: 0.75rem;"></i>Gallery</h2>
+    <div class="carousel-section">
+      <div class="carousel-container">
+        <div class="carousel-track" id="carouselTrack">
+          <div class="carousel-slide" data-type="video" data-src="assets/video/pitch.mp4">
+            <video src="assets/video/pitch.mp4" muted loop playsinline></video>
+            <div class="carousel-caption">Pitch Presentation Video</div>
+          </div>
+          <div class="carousel-slide"><img src="assets/image/aideas5.jpg" alt="Coding"><div class="carousel-caption">Mentorship Session</div></div>
+          <div class="carousel-slide"><img src="assets/image/aideas2.jpg" alt="Conference"><div class="carousel-caption">Aideas 2025</div></div>
+          <div class="carousel-slide"><img src="assets/image/aideas3.jpg" alt="Team"><div class="carousel-caption">Aideas 2025</div></div>
+          <div class="carousel-slide"><img src="assets/image/aideas2.jpg" alt="AI Workshop"><div class="carousel-caption">Team Collaboration</div></div>
+          <div class="carousel-slide"><img src="assets/image/tigercommando2.jpg" alt="Workspace"><div class="carousel-caption">Sparklab Hackathon 2025</div></div>
+          <div class="carousel-slide"><img src="assets/image/tiigercommando3.jpg" alt="Data Analysis"><div class="carousel-caption">Sparklab Hackathon 2025</div></div>
+          <div class="carousel-slide"><img src="assets/image/tigercommando4.jpg" alt="Tech Innovation"><div class="carousel-caption">Sparklab Hackathon 2025</div></div>
+          <div class="carousel-slide"><img src="assets/image/hack4gov2.jpg" alt="Coding"><div class="carousel-caption">Coding session</div></div>
+          <div class="carousel-slide"><img src="assets/image/hack4gov.jpg" alt="Mentorship"><div class="carousel-caption">Hack4gov</div></div>
+          <div class="carousel-slide"><img src="assets/image/devcon.jpg" alt="Mentorship"><div class="carousel-caption">Unleash Hacks</div></div>
+        </div>
+      </div>
+      <button class="carousel-btn carousel-btn-prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+      <button class="carousel-btn carousel-btn-next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+    </div>
+    <div class="carousel-dots" id="carouselDots"></div>
+    <hr>
+  </div>
+  
+  <div class="music-player" id="musicPlayer">
+    <video id="backgroundMusic" loop>
+      <source src="assets/video/tahanan.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="music-control" id="musicControl" style="display: none;">
+    <i class="fas fa-music"></i>
+    <span id="musicStatus">Music Playing</span>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
